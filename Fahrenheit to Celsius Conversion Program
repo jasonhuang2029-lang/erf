@@ -1,0 +1,15 @@
+# 1. Obtain a temperature in Fahrenheit from the user
+# The input is taken as a string, so we convert it to a floating-point number
+try:
+    fahrenheit = float(input("Enter the temperature in Fahrenheit (°F): "))
+
+    # 2. Apply the correct algorithm to convert Fahrenheit to Celsius
+    # C = (F - 32) * 5/9
+    celsius = (fahrenheit - 32) * 5 / 9
+
+    # 3. Print out the Celsius result clearly to the terminal
+    # Use an f-string to format the output for clarity
+    print(f"\n{fahrenheit}°F is equal to {celsius:.2f}°C")
+
+except ValueError:
+    print("Invalid input. Please enter a numerical value for the temperature.")
